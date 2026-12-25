@@ -1,0 +1,18 @@
+# Runtime data and local game files
+.godot/
+override.cfg
+*.bin
+*.cfg
+*.ini
+*.log
+*.pck
+*.so
+*.x86_64
+saves/
+saves_backup/
+mod_backups/
+
+# Generated packages
+dist/
+*.zip
+SHA256SUMS
